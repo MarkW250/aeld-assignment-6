@@ -3,6 +3,10 @@ Base repository for AESD Yocto assignments
 
 See lecture notes for details about content
 
+# Activate python env
+
+. ./bitbake-setup-venv/bin/activate
+
 # Setup
 
 Run `./setup.sh` to setup the repository for builds
